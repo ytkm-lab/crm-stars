@@ -1,5 +1,7 @@
 # CRM Stars 0.1.0-beta.1
 
+[ご要望・不具合報告 / Feedback & bug reports](https://yutakemo-app.yutakemo.workers.dev/support) · 非公開 / Private
+
 CanonのRAW動画（.CRM）に記録された星を、エクスプローラーの「評価」列で確認できる拡張機能です。EOS R5 Mark IIの実写ファイルで星の表示を確認済みです（試験版）。
 
 [**Download / ダウンロード**](https://github.com/ytkm-lab/crm-stars/releases/tag/v0.1.0-beta.1) · [日本語](https://yutakemo-app.yutakemo.workers.dev/crm-stars) · [English guide](https://yutakemo-app.yutakemo.workers.dev/en-crm-stars)
